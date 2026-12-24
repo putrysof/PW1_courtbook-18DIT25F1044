@@ -4,7 +4,6 @@
 - Student Reg. Number: [18DIT25F1044]
 - Class: [DIT4D]
 
-## Test accounts
 ## Project Description
 
 CourtBook is a web-based sports court booking system developed using PHP, HTML, CSS and Bootstrap.
@@ -30,10 +29,8 @@ The system allows users to select sports courts, make bookings, calculate bookin
 - HTML5
 - CSS3
 - Bootstrap 5.3.3
-- JavaScript
 - Laragon
 
-## Test Accounts
 
 The following accounts are provided for testing purposes only.
 
