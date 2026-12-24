@@ -1,4 +1,8 @@
+
 <?php
+require_once __DIR__ . '/includes/auth.php';
+requireLogin();
+
 $courts = require __DIR__ . '/data/courts.php';
 ?>
 
@@ -17,10 +21,19 @@ $courts = require __DIR__ . '/data/courts.php';
 
 <div class="container py-5">
 
-    <h1 class="text-center mb-2">CourtBook</h1>
-    <p class="text-center text-muted mb-5">
-        Sports Court Booking System
-    </p>
+    <!-- Header -->
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <div>
+            <h1 class="mb-0">CourtBook</h1>
+            <p class="text-muted mb-0">
+                Sports Court Booking System
+            </p>
+        </div>
+
+        <a href="logout.php" class="btn btn-danger">
+            Logout
+        </a>
+    </div>
 
     <div class="row">
 
